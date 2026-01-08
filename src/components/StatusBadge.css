@@ -1,0 +1,26 @@
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: var(--space-1) var(--space-3);
+    font-size: var(--font-size-xs);
+    font-weight: 500;
+    border-radius: var(--radius-sm);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all var(--transition-base);
+}
+
+.status-badge--draft {
+    background-color: var(--color-status-draft-bg);
+    color: var(--color-status-draft);
+}
+
+.status-badge--submitted {
+    background-color: var(--color-status-submitted-bg);
+    color: var(--color-status-submitted);
+}
+
+.status-badge--published {
+    background-color: var(--color-status-published-bg);
+    color: var(--color-status-published);
+}
